@@ -1,0 +1,6 @@
+# Minimal source dependencies; versions require environment-specific validation.
+numpy
+pandas
+torch
+transformers
+matplotlib

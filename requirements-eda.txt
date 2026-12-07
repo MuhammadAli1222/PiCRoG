@@ -1,0 +1,11 @@
+# Additional dependencies used in Corpus_Preparation_and_EDA.ipynb
+# Installation may require GPU-specific setup and system dependencies.
+tqdm
+datasets
+sentence-transformers
+faiss-cpu
+pyserini
+scikit-learn
+nltk
+spacy
+seaborn
