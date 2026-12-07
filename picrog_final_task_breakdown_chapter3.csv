@@ -1,0 +1,13 @@
+task,system,EM_Accuracy_Pct,Token_F1_Pct,RAGAS_Faithfulness,Token_Reduction_Pct,Avg_TTFT_ms,Avg_Total_Latency_ms
+RGB_Contradiction_Fact (k=8),1. Vanilla RAG (Raw Top-k),60.0,62.5,1.0,0.0,532.9,1008.7
+RGB_Contradiction_Fact (k=8),2. Static Compression (Baseline),30.0,38.33,0.4,96.0,79.4,787.7
+RGB_Contradiction_Fact (k=8),3. PiCRoG (Proposed - Obj 2),100.0,98.57,1.0,94.5,82.8,1141.5
+RGB_MultiHop_Integration (k=8),1. Vanilla RAG (Raw Top-k),100.0,75.0,1.0,0.0,623.6,1895.6
+RGB_MultiHop_Integration (k=8),2. Static Compression (Baseline),50.0,40.0,0.55,94.4,90.5,704.1
+RGB_MultiHop_Integration (k=8),3. PiCRoG (Proposed - Obj 2),70.0,63.83,0.95,79.8,161.7,1947.1
+RGB_Negative_Rejection (k=5),1. Vanilla RAG (Raw Top-k),62.5,62.5,0.75,0.0,428.6,939.4
+RGB_Negative_Rejection (k=5),2. Static Compression (Baseline),25.0,25.0,0.25,95.3,79.4,637.9
+RGB_Negative_Rejection (k=5),3. PiCRoG (Proposed - Obj 2),100.0,100.0,1.0,98.4,76.1,643.2
+RGB_Noise_Robustness (k=11),1. Vanilla RAG (Raw Top-k),100.0,89.72,1.0,0.0,935.2,1452.0
+RGB_Noise_Robustness (k=11),2. Static Compression (Baseline),0.0,4.17,0.5,96.0,88.6,432.0
+RGB_Noise_Robustness (k=11),3. PiCRoG (Proposed - Obj 2),100.0,90.83,1.0,85.7,158.0,1185.8

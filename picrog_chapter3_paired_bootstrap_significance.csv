@@ -1,0 +1,9 @@
+Comparison,Metric,Mean_Difference,95%_Bootstrap_CI,p_value,Statistically_Significant
+PiCRoG vs. Vanilla RAG,Exact Match (%),+5.71,"[-4.29, +15.71]",0.1655,Marginal
+PiCRoG vs. Vanilla RAG,Token F1 (%),+8.03,"[-0.52, +17.05]",0.0326,YES (p < 0.05)
+PiCRoG vs. Vanilla RAG,RAGAS Faithfulness,+0.02,"[-0.01, +0.07]",0.2153,Marginal
+PiCRoG vs. Vanilla RAG,Generator TTFT (ms),-499.03,"[-533.60, -467.95]",0.0000,YES (p < 0.05)
+PiCRoG vs. Static Compression,Exact Match (%),+50.00,"[+37.14, +62.86]",0.0000,YES (p < 0.05)
+PiCRoG vs. Static Compression,Token F1 (%),+46.65,"[+34.63, +58.25]",0.0000,YES (p < 0.05)
+PiCRoG vs. Static Compression,RAGAS Faithfulness,+0.47,"[+0.36, +0.59]",0.0000,YES (p < 0.05)
+PiCRoG vs. Static Compression,Generator TTFT (ms),+24.19,"[+15.72, +33.28]",1.0000,Marginal

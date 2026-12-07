@@ -1,0 +1,6 @@
+variant,EM_Accuracy_Pct,Token_F1_Pct,RAGAS_Faithfulness,Token_Reduction_Pct,Avg_TTFT_ms,Avg_Total_Latency_ms
+1. Full PiCRoG (Proposed),92.5,87.85,0.9875,89.0,123.7,1256.6
+2. w/o Conflict Resolution (Sec 3.2.2.3),62.5,53.16,0.85,94.9,92.0,1364.3
+3. w/o Negative Rejection Gate (Fig 3.1),75.0,70.35,0.8542,85.3,131.7,1473.1
+4. Pure Abstractive SLM Only (w/o Anchor),52.5,53.35,0.6417,95.6,73.3,1148.3
+5. w/o PiCRoG (Vanilla RAG Raw Top-k),82.5,73.79,0.95,0.0,655.4,1349.6

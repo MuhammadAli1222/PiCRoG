@@ -1,0 +1,4 @@
+system,EM_Accuracy_Pct,Token_F1_Pct,RAGAS_Faithfulness,RAGAS_Answer_Relevance,Token_Reduction_Pct,Avg_Generator_TTFT_ms,Avg_EndToEnd_Latency_ms,Efficiency_Gain_Eg
+1. Vanilla RAG (Raw Top-k),82.5,73.79,0.95,0.6197,0.0,655.41,1349.56,1.0
+2. Static Compression (Baseline),25.0,25.83,0.4375,0.489,95.47,84.94,630.1,2.34
+3. PiCRoG (Proposed - Obj 2),92.5,87.85,0.9875,0.5348,88.98,123.73,1256.56,5.94

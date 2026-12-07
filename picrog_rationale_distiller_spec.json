@@ -1,0 +1,83 @@
+{
+  "slm_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "cross_encoder_gate": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "window_tokens": 256,
+  "architecture_alignment": "Figure_3.1_IsUseful_Gate_to_Parallel_Rationale_Distiller",
+  "scenario_validation_audit": [
+    {
+      "scenario": "noise_filtering",
+      "status": "DISTILLED_CLEAN",
+      "has_contradiction": false,
+      "raw_tokens": 1276,
+      "refined_tokens": 32,
+      "token_reduction_rate": 0.9749,
+      "assessor_latency_ms": 52.7,
+      "distiller_latency_ms": 608.64,
+      "total_refiner_latency_ms": 661.84,
+      "chunks_in": 5,
+      "chunks_passed_useful_gate": 1,
+      "valid_rationales_kept": 1,
+      "dynamic_system_prompt": "You are a factual, evidence-grounded reasoning assistant. [PICROG CONTEXT REFINED] Noisy and redundant passages have been distilled into a coherent reasoning chain. Answer concisely based on the verified chain."
+    },
+    {
+      "scenario": "redundancy_filtering",
+      "status": "CONFLICT_HIGHLIGHTED",
+      "has_contradiction": true,
+      "raw_tokens": 3099,
+      "refined_tokens": 131,
+      "token_reduction_rate": 0.9577,
+      "assessor_latency_ms": 51.52,
+      "distiller_latency_ms": 732.35,
+      "total_refiner_latency_ms": 784.75,
+      "chunks_in": 11,
+      "chunks_passed_useful_gate": 4,
+      "valid_rationales_kept": 4,
+      "dynamic_system_prompt": "You are a factual, evidence-grounded reasoning assistant. [PICROG ALERT: CONTRADICTORY EVIDENCE DETECTED] Cross-chunk assessment identified conflicting claims in the retrieved context. Prioritize the primary verified evidence and do not hallucinate from counterfactual noise."
+    },
+    {
+      "scenario": "contradiction_resolution",
+      "status": "DISTILLED_CLEAN",
+      "has_contradiction": false,
+      "raw_tokens": 981,
+      "refined_tokens": 34,
+      "token_reduction_rate": 0.9653,
+      "assessor_latency_ms": 26.4,
+      "distiller_latency_ms": 665.1,
+      "total_refiner_latency_ms": 691.85,
+      "chunks_in": 5,
+      "chunks_passed_useful_gate": 1,
+      "valid_rationales_kept": 1,
+      "dynamic_system_prompt": "You are a factual, evidence-grounded reasoning assistant. [PICROG CONTEXT REFINED] Noisy and redundant passages have been distilled into a coherent reasoning chain. Answer concisely based on the verified chain."
+    },
+    {
+      "scenario": "multi_chunk_coherence",
+      "status": "DISTILLED_CLEAN",
+      "has_contradiction": false,
+      "raw_tokens": 794,
+      "refined_tokens": 80,
+      "token_reduction_rate": 0.8992,
+      "assessor_latency_ms": 23.77,
+      "distiller_latency_ms": 1465.57,
+      "total_refiner_latency_ms": 1489.8,
+      "chunks_in": 5,
+      "chunks_passed_useful_gate": 2,
+      "valid_rationales_kept": 2,
+      "dynamic_system_prompt": "You are a factual, evidence-grounded reasoning assistant. [PICROG CONTEXT REFINED] Noisy and redundant passages have been distilled into a coherent reasoning chain. Answer concisely based on the verified chain."
+    },
+    {
+      "scenario": "unanswerable_rejection",
+      "status": "DISTILLED_CLEAN",
+      "has_contradiction": false,
+      "raw_tokens": 430,
+      "refined_tokens": 47,
+      "token_reduction_rate": 0.8907,
+      "assessor_latency_ms": 17.79,
+      "distiller_latency_ms": 992.97,
+      "total_refiner_latency_ms": 1011.08,
+      "chunks_in": 2,
+      "chunks_passed_useful_gate": 1,
+      "valid_rationales_kept": 1,
+      "dynamic_system_prompt": "You are a factual, evidence-grounded reasoning assistant. [PICROG CONTEXT REFINED] Noisy and redundant passages have been distilled into a coherent reasoning chain. Answer concisely based on the verified chain."
+    }
+  ]
+}
